@@ -1,0 +1,15 @@
+body{
+  font-family: 'Cabinet Grotesk', sans-serif;
+  background-color: transparent;
+}
+
+.form-control, 
+.form-select {
+  background-color: rgba(255, 255, 255, 0.15) !important; /* semi-transparent */
+  color: rgba(56, 56, 56, 0.6); /* makes text visible */
+  border: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+.form-control::placeholder {
+  color: rgba(56, 56, 56, 0.6); /* makes placeholder text semi-transparent */
+}
