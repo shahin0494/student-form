@@ -41,7 +41,7 @@ function Form() {
             console.log(values);
             setSubmittedData(values); // store form data
             setShow(true);            // open modal
-            // action.resetForm();
+            action.resetForm();
         }
     })
     // console.log(formik.errors);
